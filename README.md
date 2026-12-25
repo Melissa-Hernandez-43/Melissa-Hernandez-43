@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hello, I'm Melissa-Hernandez-43 🔥
 
-<!--
-**Melissa-Hernandez-43/Melissa-Hernandez-43** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Building one commit at a time. Computer engineering student.
 
-Here are some ideas to get you started:
+I'm a computer engineering student. Building cool things on the internet. Writing from Riga, Latvia.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Languages
+
+- Speaks Spanish, Ukrainian & a bit of Malay
+
+## Things I build with
+
+- Lua
+- Kotlin & Android
+- Go
+- PHP
+- HTML & CSS
+
+## About me
+
+- 🌱 Learning Hebrew and Croatian
+- 🔭 Currently building a notes app
+- 💬 Ask me about CSS
+
+## Things I'm into
+
+- web performance
+- performance
+
+---
+
+_Simplicity is prerequisite for reliability. — Edsger W. Dijkstra_
